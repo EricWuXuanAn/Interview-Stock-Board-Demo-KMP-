@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<resources>
+    <string name = "market_top_bar_title">上市個股</string>
+    <string name="market_top_bar_subtitle">上市股票行情與交易資訊</string>
+
+    <string name="stock_option_closing_price">收盤價</string>
+    <string name="stock_option_stock_code">股票代碼</string>
+    <string name="stock_option_monthly_average_price">月平均價</string>
+    <string name="stock_option_change_price">漲跌價差</string>
+    <string name="stock_option_traded_volumn">成交股數</string>
+    <string name="stock_option_traded_value">成交金額</string>
+    <string name="stock_option_transaction_count">成交比數</string>
+    <string name="stock_option_descending_default">是否降序排序</string>
+    <string name="stock_option_sheet_title">排序方式</string>
+
+    <string name="str_traded_price">成交金額</string>
+    <string name="str_traded_volumn">成交股數</string>
+    <string name="str_transaction_count">成交筆數</string>
+    <string name="str_highest_price">最高價</string>
+    <string name="str_lowest_price">最低價</string>
+    <string name="str_opening_price">開盤價</string>
+    <string name="str_closing_price">收盤價</string>
+    <string name="str_monthly_average_price">月平均價</string>
+    <string name="str_price_change">漲跌價差</string>
+    <string name="str_change_percent">漲跌幅</string>
+    <string name="str_change_price">漲跌價</string>
+    <string name="str_dividend_yield">殖利率</string>
+    <string name="str_pr_ratio">本益比</string>
+    <string name="str_pb_ratio">股價淨值比</string>
+</resources>
